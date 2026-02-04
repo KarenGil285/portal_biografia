@@ -1,21 +1,52 @@
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-     crossorigin=""/>
-     <link rel="stylesheet" href="style.css">
-      <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-     crossorigin=""></script>
-    <title>Biblografia</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <title>Biografía</title>
 </head>
 <body>
-    <h1>Karen Valentina Gil</h1>
-    <div>Aqui va la foto</div>
-    <div> Aqui va la biografia de la persona</div>
-    <div id="map"></div>
+
+    <header class="header">
+        <h1>Karen Valentina Gil</h1>
+        <p>Biografía personal</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card perfil">
+            <img src="C:\Users\Estudiantes\Documents\Proyectos_POO\20250503_201355_045.jpg" alt="Foto de Karen Valentina Gil">
+            <div class="datos">
+                <h2>Datos personales</h2>
+                <p><strong>Nacimiento:</strong> 2002</p>
+                <p><strong>Ciudad:</strong> Bogotá, Colombia</p>
+                <p><strong>Estudios:</strong> Colegio Madre Paula Montal</p>
+            </div>
+        </section>
+
+        <section class="card biografia">
+            <h2>Biografía</h2>
+            <p>
+                Nació en el año 2002 en la ciudad de Bogotá. Estudió en el colegio Madre Paula Montal,
+                donde inició su formación académica y desarrolló intereses personales y profesionales.
+                Estudió ingenería Ambiental en la Universidad Distrital Francisco José de Caldas, donde
+                se graduó en el año 2025. 
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Lugar de Trabajo</h2>
+            <div id="map"></div>
+        </section>
+
+    </main>
+
     <script src="program.js"></script>
 </body>
 </html>
